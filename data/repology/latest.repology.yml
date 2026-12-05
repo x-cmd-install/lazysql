@@ -1,3 +1,14 @@
+- repo: nix_stable_24_05
+  srcname: lazysql
+  visiblename: lazysql
+  version: 0.1.8
+  origversion: null
+  status: outdated
+  summary: A cross-platform TUI database management tool written in Go
+  maintainers:
+    - kanielrkirby@runbox.com
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: lazysql
   binnames:
@@ -18,9 +29,9 @@
   srcname: lazysql
   binname: lazysql
   visiblename: lazysql
-  version: 0.5.5
-  origversion: 0.5.5-3
-  status: outdated
+  version: 0.7.0
+  origversion: 0.7.0-1
+  status: newest
   summary: A cross-platform TUI database management tool written in Go
   maintainers:
     - ogrigorios@aur
@@ -67,17 +78,6 @@
     - MIT
   categories:
     - databases
-- repo: nix_stable_24_05
-  srcname: lazysql
-  visiblename: lazysql
-  version: 0.1.8
-  origversion: null
-  status: outdated
-  summary: A cross-platform TUI database management tool written in Go
-  maintainers:
-    - kanielrkirby@runbox.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: lazysql
   visiblename: lazysql
@@ -122,6 +122,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: lazysql
+  visiblename: lazysql
+  version: 0.7.0
+  origversion: null
+  status: newest
+  summary: Cross-platform TUI database management tool written in Go
+  maintainers:
+    - kamadorueda@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: lazysql
   visiblename: lazysql
@@ -133,6 +144,22 @@
     - kamadorueda@gmail.com
   licenses:
     - MIT
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: lazysql
+  binnames:
+    - lazysql
+    - lazysql-debuginfo
+    - lazysql-debugsource
+  visiblename: lazysql
+  version: 0.7.0
+  origversion: 0.7.0-1.1
+  status: newest
+  summary: Terminal UI database management tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: scoop
   subrepo: extras
   binname: lazysql
