@@ -14,11 +14,11 @@ x install lazysql
 
 ## Code insight
 
-Total: **42,758** lines of code across **159** files in the top 5 languages.
+Total: **43,325** lines of code across **163** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 39,672 | 1,796 | 5,871 | 145 |
+| Go | 40,239 | 1,821 | 5,919 | 149 |
 | Json | 1,561 | 0 | 0 | 2 |
 | Sql | 723 | 10 | 63 | 6 |
 | JavaScript | 532 | 10 | 33 | 2 |
@@ -32,27 +32,27 @@ Total: **42,758** lines of code across **159** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-10-12)
-- **Last commit**: 2026-10-19
+- **Last commit**: 2026-12-09
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 4,473 · **Forks**: 223 · **Open issues**: 158 · **Contributors**: 61
+- **Stars**: 4,475 · **Forks**: 223 · **Open issues**: 158 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 156 · **Open PRs**: 15 · **Closed issues**: 127 · **Open issues**: 31 · **Commits**: 795
+- **Releases**: 50 · **Merged PRs**: 160 · **Open PRs**: 11 · **Closed issues**: 127 · **Open issues**: 31 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 1 | 1 | 7 | 1 | 4 | 1 |
-| 90d | 2026-09-10 | 5 | 17 | 8 | 2 | 7 | 49 |
-| last180d | 2026-06-12 | 7 | 31 | 11 | 12 | 7 | 110 |
-| 360d | 2025-12-14 | 17 | 62 | 15 | 27 | 14 | 181 |
-| last720d | 2024-12-19 | 28 | 99 | 15 | 63 | 25 | 466 |
+| 30d | 2026-11-10 | 0 | 1 | 2 | 0 | 1 | 26 |
+| last60d | 2026-10-11 | 1 | 5 | 3 | 1 | 4 | 30 |
+| 90d | 2026-09-11 | 5 | 20 | 4 | 1 | 7 | 78 |
+| last180d | 2026-06-13 | 7 | 35 | 7 | 12 | 7 | 139 |
+| 360d | 2025-12-15 | 17 | 66 | 11 | 27 | 14 | 210 |
+| last720d | 2024-12-20 | 28 | 103 | 11 | 63 | 25 | 500 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for lazysql lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:42:28Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:41:11Z._
