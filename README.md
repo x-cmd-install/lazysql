@@ -37,7 +37,7 @@ Total: **43,325** lines of code across **163** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,483 · **Forks**: 224 · **Open issues**: 158 · **Contributors**: 63
+- **Stars**: 4,486 · **Forks**: 224 · **Open issues**: 158 · **Contributors**: 63
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **43,325** lines of code across **163** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 3 | 0 | 1 | 26 |
-| last60d | 2026-10-16 | 0 | 4 | 4 | 0 | 4 | 29 |
-| 90d | 2026-09-16 | 4 | 18 | 5 | 1 | 7 | 67 |
-| last180d | 2026-06-18 | 7 | 35 | 8 | 12 | 7 | 139 |
-| 360d | 2025-12-20 | 16 | 64 | 11 | 26 | 13 | 203 |
-| last720d | 2024-12-25 | 28 | 103 | 12 | 63 | 25 | 500 |
+| 30d | 2026-11-16 | 0 | 1 | 3 | 0 | 1 | 26 |
+| last60d | 2026-10-17 | 0 | 4 | 4 | 0 | 4 | 29 |
+| 90d | 2026-09-17 | 4 | 16 | 5 | 1 | 6 | 67 |
+| last180d | 2026-06-19 | 7 | 35 | 8 | 12 | 7 | 139 |
+| 360d | 2025-12-21 | 15 | 63 | 11 | 26 | 13 | 203 |
+| last720d | 2024-12-26 | 28 | 103 | 12 | 63 | 25 | 500 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for lazysql lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:55:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:18:49Z._
