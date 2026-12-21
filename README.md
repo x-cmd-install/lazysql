@@ -47,12 +47,12 @@ Total: **43,325** lines of code across **163** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 4 | 0 | 1 | 21 |
-| last60d | 2026-10-21 | 0 | 4 | 4 | 0 | 4 | 28 |
-| 90d | 2026-09-21 | 4 | 12 | 6 | 1 | 6 | 49 |
-| last180d | 2026-06-23 | 7 | 35 | 9 | 12 | 7 | 127 |
-| 360d | 2025-12-25 | 15 | 62 | 12 | 23 | 13 | 201 |
-| last720d | 2024-12-30 | 28 | 103 | 13 | 62 | 25 | 492 |
+| 30d | 2026-11-21 | 0 | 1 | 3 | 0 | 1 | 21 |
+| last60d | 2026-10-22 | 0 | 4 | 4 | 0 | 4 | 28 |
+| 90d | 2026-09-22 | 4 | 11 | 6 | 1 | 5 | 49 |
+| last180d | 2026-06-24 | 7 | 35 | 9 | 12 | 7 | 127 |
+| 360d | 2025-12-26 | 15 | 62 | 12 | 23 | 13 | 201 |
+| last720d | 2024-12-31 | 28 | 103 | 13 | 62 | 25 | 492 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for lazysql lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:17:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:53:57Z._
