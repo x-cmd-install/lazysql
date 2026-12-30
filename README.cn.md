@@ -37,22 +37,22 @@ x install lazysql
 
 ## 流行度
 
-- **Star**: 4,496 · **Fork**: 225 · **开放 issue**: 158 · **贡献者**: 67
+- **Star**: 4,499 · **Fork**: 226 · **开放 issue**: 158 · **贡献者**: 67
 
 ## 累计统计
 
-- **发布数**: 50 · **已合并 PR**: 168 · **开放 PR**: 7 · **已关闭 issue**: 128 · **开放 issue**: 30 · **提交数**: 981
+- **发布数**: 50 · **已合并 PR**: 168 · **开放 PR**: 9 · **已关闭 issue**: 128 · **开放 issue**: 30 · **提交数**: 981
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 0 | 0 | 0 | 145 |
-| last60d | 2026-10-30 | 0 | 7 | 0 | 0 | 3 | 152 |
-| 90d | 2026-09-30 | 2 | 17 | 0 | 1 | 4 | 170 |
-| last180d | 2026-07-02 | 6 | 41 | 3 | 8 | 6 | 266 |
-| 360d | 2026-01-03 | 14 | 68 | 6 | 24 | 12 | 336 |
-| last720d | 2025-01-08 | 27 | 109 | 7 | 63 | 22 | 623 |
+| 30d | 2026-11-30 | 0 | 4 | 2 | 0 | 0 | 145 |
+| last60d | 2026-10-31 | 0 | 7 | 2 | 0 | 3 | 152 |
+| 90d | 2026-10-01 | 2 | 15 | 2 | 1 | 4 | 170 |
+| last180d | 2026-07-03 | 6 | 41 | 5 | 8 | 6 | 266 |
+| 360d | 2026-01-04 | 14 | 68 | 8 | 24 | 12 | 336 |
+| last720d | 2025-01-09 | 27 | 109 | 9 | 63 | 22 | 623 |
 
 ## Release 资产
 
@@ -68,6 +68,17 @@ x install lazysql
 | [lazysql_Windows_i386.zip](https://github.com/jorgerojas26/lazysql/releases/download/v0.7.0/lazysql_Windows_i386.zip) | 8.5 MiB | `native/win/x64` |
 | [lazysql_Windows_x86_64.zip](https://github.com/jorgerojas26/lazysql/releases/download/v0.7.0/lazysql_Windows_x86_64.zip) | 8.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lazysql) 上共有 **18** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.7.0` | ✅ latest |
+| Nix unstable | `0.7.0` | ✅ latest |
+| Void | `0.7.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.7.0` | ✅ latest |
+
 ## 改进这些数据
 
 lazysql 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazysql` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +88,4 @@ lazysql 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:23:15Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:48:36Z._
