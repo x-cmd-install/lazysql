@@ -37,7 +37,7 @@ Total: **65,583** lines of code across **273** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,499 · **Forks**: 226 · **Open issues**: 158 · **Contributors**: 67
+- **Stars**: 4,503 · **Forks**: 226 · **Open issues**: 158 · **Contributors**: 67
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **65,583** lines of code across **273** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 2 | 0 | 0 | 145 |
-| last60d | 2026-10-31 | 0 | 7 | 2 | 0 | 3 | 152 |
-| 90d | 2026-10-01 | 2 | 15 | 2 | 1 | 4 | 170 |
-| last180d | 2026-07-03 | 6 | 41 | 5 | 8 | 6 | 266 |
-| 360d | 2026-01-04 | 14 | 68 | 8 | 24 | 12 | 336 |
-| last720d | 2025-01-09 | 27 | 109 | 9 | 63 | 22 | 623 |
+| 30d | 2026-12-01 | 0 | 4 | 2 | 0 | 0 | 145 |
+| last60d | 2026-11-01 | 0 | 7 | 2 | 0 | 3 | 152 |
+| 90d | 2026-10-02 | 2 | 15 | 2 | 1 | 4 | 170 |
+| last180d | 2026-07-04 | 6 | 41 | 5 | 8 | 6 | 266 |
+| 360d | 2026-01-05 | 14 | 68 | 8 | 24 | 12 | 336 |
+| last720d | 2025-01-10 | 27 | 109 | 9 | 63 | 22 | 623 |
 
 ## Release assets
 
@@ -68,17 +68,6 @@ Total: **65,583** lines of code across **273** files in the top 5 languages.
 | [lazysql_Windows_i386.zip](https://github.com/jorgerojas26/lazysql/releases/download/v0.7.0/lazysql_Windows_i386.zip) | 8.5 MiB | `native/win/x64` |
 | [lazysql_Windows_x86_64.zip](https://github.com/jorgerojas26/lazysql/releases/download/v0.7.0/lazysql_Windows_x86_64.zip) | 8.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/lazysql). **11** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.7.0` | ✅ latest |
-| Nix unstable | `0.7.0` | ✅ latest |
-| Void | `0.7.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.7.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for lazysql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazysql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +77,4 @@ Install metadata for lazysql lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:48:35Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:48:45Z._
